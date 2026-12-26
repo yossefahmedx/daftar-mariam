@@ -128,7 +128,10 @@
 
   function topbar(o) {
     var back = o.back ? '<button class="back" data-go="' + o.back + '">' + I('back', 14) + ' ' + esc(o.backLabel || 'الرئيسية') + '</button>' : '';
-    var right = o.brand ? '<div class="brand' + (o.mark ? ' mark' : '') + '">' + esc(o.brand) + '</div>' : '<div></div>';
+    var stacked = (o.brand === SITE.name && SITE.nameSub)
+      ? '<span class="b1">' + esc(SITE.nameTop) + '</span><span class="b2">' + esc(SITE.nameSub) + '</span>'
+      : esc(o.brand);
+    var right = o.brand ? '<div class="brand' + (o.mark ? ' mark' : '') + '">' + stacked + '</div>' : '<div></div>';
     var who = o.who ? '<div class="who">' + esc(o.who) + '</div>' : '';
     var bar = o.pct == null ? '' : '<div class="bar"><i style="width:' + o.pct + '%"></i></div>';
     var meta = (o.right || o.left) ? '<div class="meta"><span>' + (o.right || '') + '</span><span>' + (o.left || '') + '</span></div>' : '';
