@@ -1,9 +1,9 @@
-@font-face{font-family:'PlexAr';src:url('fonts/IBMPlexSansArabic-Regular.ttf');font-weight:400}
-@font-face{font-family:'PlexAr';src:url('fonts/IBMPlexSansArabic-Medium.ttf');font-weight:500}
-@font-face{font-family:'PlexAr';src:url('fonts/IBMPlexSansArabic-SemiBold.ttf');font-weight:600}
-@font-face{font-family:'PlexAr';src:url('fonts/IBMPlexSansArabic-Bold.ttf');font-weight:700}
-@font-face{font-family:'Naskh';src:url('fonts/NotoNaskhArabic-Regular.ttf');font-weight:400}
-@font-face{font-family:'Naskh';src:url('fonts/NotoNaskhArabic-Bold.ttf');font-weight:700}
+@font-face{font-family:'PlexAr';src:url('IBMPlexSansArabic-Regular.ttf');font-weight:400}
+@font-face{font-family:'PlexAr';src:url('IBMPlexSansArabic-Medium.ttf');font-weight:500}
+@font-face{font-family:'PlexAr';src:url('IBMPlexSansArabic-SemiBold.ttf');font-weight:600}
+@font-face{font-family:'PlexAr';src:url('IBMPlexSansArabic-Bold.ttf');font-weight:700}
+@font-face{font-family:'Naskh';src:url('NotoNaskhArabic-Regular.ttf');font-weight:400}
+@font-face{font-family:'Naskh';src:url('NotoNaskhArabic-Bold.ttf');font-weight:700}
 
 :root{
   --paper:#F7F4EC;
